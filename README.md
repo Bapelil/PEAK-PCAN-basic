@@ -2,8 +2,8 @@
 
 A Windows Forms tool for monitoring CAN / CAN FD traffic through a PEAK-System PCAN interface. It is built on the official **PCAN-Basic** C# sample, extended to measure the **minimum and maximum cycle time of every CAN ID** on the bus, so you can quickly spot messages that arrive too fast, too slowly, or stop arriving altogether.
 
-<!-- Add a screenshot of the main window here -->
-<!-- ![Main window](docs/screenshot.png) -->
+<img width="733" height="714" alt="image" src="https://github.com/user-attachments/assets/e1e53459-9c53-4645-bf6a-6bfff711dc8a" />
+
 
 ## Features
 

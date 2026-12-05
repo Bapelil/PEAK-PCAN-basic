@@ -34,7 +34,7 @@ A Windows Forms tool for monitoring CAN / CAN FD traffic through a PEAK-System P
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/<bapelil>/<https://github.com/Bapelil/PEAK-PCAN-basic>.git
    ```
 2. Open `PCANBasicExample.sln` in Visual Studio.
 3. Restore NuGet packages (right-click the solution → *Restore NuGet Packages*).
